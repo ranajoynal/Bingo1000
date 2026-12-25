@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>১০০০ বলের বিঙ্গো</title>
+<meta name="claude:search" content="A Bengali lottery with 1000 numbered tickets. An organiser enters each person’s name, gives them a ticket, and draws a winner from the sold tickets, all on one device.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div id="big">?</div>
+<div id="say" aria-live="polite"></div>
+<div id="ticket" hidden><b>ভাগ্য লটারি</b><strong id="tno"></strong><small id="towner"></small></div>
+<input id="who" placeholder="নাম" maxlength="30" style="width:110px" aria-label="নাম">
+<select id="code" aria-label="টিকিট কোড" style="max-width:170px"></select>
+<button id="choose">টিকিট সংগ্রহ</button>
+<div><small>পয়েন্ট কেনা যায় না, টাকায় বদলানোও যায় না।</small></div>
+<div><button class="go" id="draw">লটারি ড্র করুন</button> <button id="again">সব মুছুন</button> <button id="left" aria-pressed="false">বাকি টিকিট</button></div>
+</header>
+<div id="grid"></div>
+<script src="app.js"></script>
+</body>
+</html>
